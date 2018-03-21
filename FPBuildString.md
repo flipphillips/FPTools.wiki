@@ -1,4 +1,4 @@
 # FPBuildString
 
-FPBuildString::usage
+FPBuildString[path] returns the current build number as a string.
 

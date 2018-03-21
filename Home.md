@@ -1,60 +1,64 @@
 [`ApplyIf`](ApplyIf)
 
-ApplyIf::usage
+ApplyIf[f,g,x] applies g to x if f[x] is True.
 
 [`ConceptBroaden`](ConceptBroaden)
 
-ConceptBroaden::usage
+ConceptBroaden[entity,depth] recursively climbs the Concept hierarchy until it hits the terminal Concept 'Entity' or after depth dives. Returns a list of Broader Concepts at each level.
+
+[`ConceptDepth`](ConceptDepth)
+
+ConceptDepth[entity] computes the distance to the root of the Entity tree.
 
 [`ConceptDistance`](ConceptDistance)
 
-ConceptDistance::usage
+ConceptDistance[entitya,entityb] determines the distance in 'concept steps' between concept a and b.
 
 [`EntityPropertiesDataset`](EntityPropertiesDataset)
 
-EntityPropertiesDataset::usage
+EntityPropertiesDataset[entity] does its best to list all the properties associated with the entity object supplied.
 
 [`FPBuildString`](FPBuildString)
 
-FPBuildString::usage
+FPBuildString[path] returns the current build number as a string.
 
 [`FPImageIdentify`](FPImageIdentify)
 
-FPImageIdentify::usage
+FPImageIdentify[image,n] does the standard image identify returnig n (default 5) items and its probabilities.
 
 [`FPVersionBumpBuild`](FPVersionBumpBuild)
 
-FPVersionBumpBuild::usage
+FPVersionBumpBuild[path] updates the build number in the version json file.
 
 [`FPVersionInformation`](FPVersionInformation)
 
-FPVersionInformation::usage
+FPVersionInformation[path] gives an association with my primitive home grown versioning system.
 
 [`FPVersionString`](FPVersionString)
 
-FPVersionString::usage
+FPVersionString[path] returns the current build as a string. the option "Build->True" adds the build number to the end of the string.
 
 [`FPWriteVersionInformation`](FPWriteVersionInformation)
 
-FPWriteVersionInformation::usage
+FPWriteVersionInformation[path,vi] takes a version information structure and writes it out. At this point it doesn't validate its structure.
+
+[`PropertiesAvailability`](PropertiesAvailability)
+
+PropertiesAvailability[object] returns the {available, unavailable} properties for an object.
 
 [`PropertiesDataset`](PropertiesDataset)
 
-PropertiesDataset::usage
-
-[`PropertiesInformation`](PropertiesInformation)
-
-PropertiesInformation::usage
+PropertiesDataset[object] returns a TableForm of the available properties for object.
 
 [`Spelunk`](Spelunk)
 
-Spelunk::usage
+Spelunk[symbol] will discover the definition of symbol. Underlined symbols in the output are clickable.
 
 [`UpdatePacletFile`](UpdatePacletFile)
 
-UpdatePacletFile::usage
+UpdatePacletFile[ppath,vpath] writes a new PacletInfo file based on the current version and build in the FP version.json system.
 
 [`$MachineAddressesExternal`]($MachineAddressesExternal)
 
-$MachineAddressesExternal::usage
+$MachineAddressesExternal gives the IP address of this machine as seen by the outside world.
 

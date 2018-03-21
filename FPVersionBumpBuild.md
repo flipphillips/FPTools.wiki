@@ -1,4 +1,4 @@
 # FPVersionBumpBuild
 
-FPVersionBumpBuild::usage
+FPVersionBumpBuild[path] updates the build number in the version json file.
 
