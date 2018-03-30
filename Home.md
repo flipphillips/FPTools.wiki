@@ -1,6 +1,14 @@
+[`AddAlphaChannel`](AddAlphaChannel)
+
+AddAlphaChannel[image] adds a unity alpha channel to image.
+
 [`ApplyIf`](ApplyIf)
 
 ApplyIf[f,g,x] applies g to x if f[x] is True.
+
+[`BlurFaces`](BlurFaces)
+
+BlurFaces[image,{r}] blurs faces in image. Optional argument r specifies radius.
 
 [`ConceptBroaden`](ConceptBroaden)
 
@@ -18,29 +26,9 @@ ConceptDistance[entitya,entityb] determines the distance in 'concept steps' betw
 
 EntityPropertiesDataset[entity] does its best to list all the properties associated with the entity object supplied.
 
-[`FPBuildString`](FPBuildString)
+[`ImageIdentifyFP`](ImageIdentifyFP)
 
-FPBuildString[path] returns the current build number as a string.
-
-[`FPImageIdentify`](FPImageIdentify)
-
-FPImageIdentify[image,n] does the standard image identify returnig n (default 5) items and its probabilities.
-
-[`FPVersionBumpBuild`](FPVersionBumpBuild)
-
-FPVersionBumpBuild[path] updates the build number in the version json file.
-
-[`FPVersionInformation`](FPVersionInformation)
-
-FPVersionInformation[path] gives an association with my primitive home grown versioning system.
-
-[`FPVersionString`](FPVersionString)
-
-FPVersionString[path] returns the current build as a string. the option "Build->True" adds the build number to the end of the string.
-
-[`FPWriteVersionInformation`](FPWriteVersionInformation)
-
-FPWriteVersionInformation[path,vi] takes a version information structure and writes it out. At this point it doesn't validate its structure.
+ImageIdentifyFP[image,{n}] does the standard image identify returnig n (default 5) items and its probabilities.
 
 [`PropertiesAvailability`](PropertiesAvailability)
 
@@ -50,6 +38,10 @@ PropertiesAvailability[object] returns the {available, unavailable} properties f
 
 PropertiesDataset[object] returns a TableForm of the available properties for object.
 
+[`RectangleToDisk`](RectangleToDisk)
+
+RectangleToDisk[rect] takes a rectangle and returns an equivalent disk.
+
 [`Spelunk`](Spelunk)
 
 Spelunk[symbol] will discover the definition of symbol. Underlined symbols in the output are clickable.
@@ -57,6 +49,34 @@ Spelunk[symbol] will discover the definition of symbol. Underlined symbols in th
 [`UpdatePacletFile`](UpdatePacletFile)
 
 UpdatePacletFile[ppath,vpath] writes a new PacletInfo file based on the current version and build in the FP version.json system.
+
+[`VersionBuildString`](VersionBuildString)
+
+VersionBuildString[path] returns the current build number as a string.
+
+[`VersionBumpBuild`](VersionBumpBuild)
+
+VersionBumpBuild[path] updates the build number in the version json file.
+
+[`VersionInformation`](VersionInformation)
+
+VersionInformation[path] gives an association with my primitive home grown versioning system.
+
+[`VersionString`](VersionString)
+
+VersionString[path] returns the current build as a string. the option "Build->True" adds the build number to the end of the string.
+
+[`VersionWriteInformation`](VersionWriteInformation)
+
+VersionWriteInformation[path,vi] takes a version information structure and writes it out. At this point it doesn't validate its structure.
+
+[`$FPToolsDebug`]($FPToolsDebug)
+
+$FPToolsDebug let's us know if the package was built with any debugging tools.
+
+[`$FPToolsVersion`]($FPToolsVersion)
+
+$FPToolsVersion gives its best guess as to the version we're using.
 
 [`$MachineAddressesExternal`]($MachineAddressesExternal)
 
