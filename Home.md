@@ -26,9 +26,21 @@ ConceptDistance[entitya,entityb] determines the distance in 'concept steps' betw
 
 EntityPropertiesDataset[entity] does its best to list all the properties associated with the entity object supplied.
 
+[`FindZeroCrossings`](FindZeroCrossings)
+
+FindZeroCrossings[list] returns pairs that indicate zero-crossing locations in list.
+
 [`ImageIdentifyFP`](ImageIdentifyFP)
 
 ImageIdentifyFP[image,{n}] does the standard image identify returnig n (default 5) items and its probabilities.
+
+[`ImportAsDataset`](ImportAsDataset)
+
+ImportAsDataset[f] imports f and uses the first row as column headers. Default options are "Headers"->True, "RowNames"->False, "ImportOptions->None" 
+
+[`ImportMP4Frame`](ImportMP4Frame)
+
+ImportMP4Frame[file,frame] extracts frame `frame` from MP4 file `file`.
 
 [`PropertiesAvailability`](PropertiesAvailability)
 
@@ -69,6 +81,10 @@ VersionString[path] returns the current build as a string. the option "Build->Tr
 [`VersionWriteInformation`](VersionWriteInformation)
 
 VersionWriteInformation[path,vi] takes a version information structure and writes it out. At this point it doesn't validate its structure.
+
+[`$FFMpegPath`]($FFMpegPath)
+
+$FFMpegPath is the path to the `ffmpeg` executable.
 
 [`$FPToolsDebug`]($FPToolsDebug)
 
