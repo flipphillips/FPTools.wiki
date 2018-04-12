@@ -1,4 +1,0 @@
-# PropertiesInformation
-
-PropertiesInformation::usage
-
