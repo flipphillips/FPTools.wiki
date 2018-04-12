@@ -27,6 +27,7 @@ ConceptDistance[entitya,entityb] determines the distance in 'concept steps' betw
 EntityPropertiesDataset[entity] does its best to list all the properties associated with the entity object supplied.
 
 [`FindZeroCrossings`](FindZeroCrossings)
+<<<<<<< HEAD
 
 FindZeroCrossings[list] returns pairs that indicate zero-crossing locations in list.
 
@@ -49,6 +50,22 @@ ImportMP4Frames[file,start,dur] extracts frames from start of dur from MP4 file 
 [`ImportWebFrame`](ImportWebFrame)
 
 ImportWebFrame[url] grabs a frame from the stream at url.
+=======
+
+FindZeroCrossings[list] returns pairs that indicate zero-crossing locations in list.
+
+[`ImageIdentifyFP`](ImageIdentifyFP)
+
+ImageIdentifyFP[image,{n}] does the standard image identify returnig n (default 5) items and its probabilities.
+
+[`ImportAsDataset`](ImportAsDataset)
+
+ImportAsDataset[f] imports f and uses the first row as column headers. Default options are "Headers"->True, "RowNames"->False, "ImportOptions->None" 
+
+[`ImportMP4Frame`](ImportMP4Frame)
+
+ImportMP4Frame[file,frame] extracts frame `frame` from MP4 file `file`.
+>>>>>>> eb7bae1a00232736f4e6dab16d54824d0c80e521
 
 [`PropertiesAvailability`](PropertiesAvailability)
 
