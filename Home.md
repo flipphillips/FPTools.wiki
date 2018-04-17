@@ -27,9 +27,20 @@ ConceptDistance[entitya,entityb] determines the distance in 'concept steps' betw
 EntityPropertiesDataset[entity] does its best to list all the properties associated with the entity object supplied.
 
 [`FindZeroCrossings`](FindZeroCrossings)
-<<<<<<< HEAD
 
 FindZeroCrossings[list] returns pairs that indicate zero-crossing locations in list.
+
+[`GACrossover`](GACrossover)
+
+GACrossover[c1,c2] performs a random crossover of c1 & c2. Returns two offspring.
+
+[`GAMutate`](GAMutate)
+
+GAMutate[chromo] mutates a chromosome.
+
+[`GARepopulate`](GARepopulate)
+
+GARepopulate[pop,fitfunc] creates a new population using fitfunc.
 
 [`ImageIdentifyFP`](ImageIdentifyFP)
 
@@ -50,22 +61,6 @@ ImportMP4Frames[file,start,dur] extracts frames from start of dur from MP4 file 
 [`ImportWebFrame`](ImportWebFrame)
 
 ImportWebFrame[url] grabs a frame from the stream at url.
-=======
-
-FindZeroCrossings[list] returns pairs that indicate zero-crossing locations in list.
-
-[`ImageIdentifyFP`](ImageIdentifyFP)
-
-ImageIdentifyFP[image,{n}] does the standard image identify returnig n (default 5) items and its probabilities.
-
-[`ImportAsDataset`](ImportAsDataset)
-
-ImportAsDataset[f] imports f and uses the first row as column headers. Default options are "Headers"->True, "RowNames"->False, "ImportOptions->None" 
-
-[`ImportMP4Frame`](ImportMP4Frame)
-
-ImportMP4Frame[file,frame] extracts frame `frame` from MP4 file `file`.
->>>>>>> eb7bae1a00232736f4e6dab16d54824d0c80e521
 
 [`PropertiesAvailability`](PropertiesAvailability)
 
@@ -82,6 +77,10 @@ RectangleToDisk[rect] takes a rectangle and returns an equivalent disk.
 [`Spelunk`](Spelunk)
 
 Spelunk[symbol] will discover the definition of symbol. Underlined symbols in the output are clickable.
+
+[`UnitizedGaussianPDF`](UnitizedGaussianPDF)
+
+UnitizedGaussian[mu,sigma] gives a pure function of a PDF whose value at the mean = 1.0.
 
 [`UpdatePacletFile`](UpdatePacletFile)
 
