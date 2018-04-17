@@ -78,10 +78,6 @@ RectangleToDisk[rect] takes a rectangle and returns an equivalent disk.
 
 Spelunk[symbol] will discover the definition of symbol. Underlined symbols in the output are clickable.
 
-[`UnitizedGaussianPDF`](UnitizedGaussianPDF)
-
-UnitizedGaussian[mu,sigma] gives a pure function of a PDF whose value at the mean = 1.0.
-
 [`UpdatePacletFile`](UpdatePacletFile)
 
 UpdatePacletFile[ppath,vpath] writes a new PacletInfo file based on the current version and build in the FP version.json system.
