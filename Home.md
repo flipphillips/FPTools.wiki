@@ -26,6 +26,10 @@ ConceptDistance[entitya,entityb] determines the distance in 'concept steps' betw
 
 EntityPropertiesDataset[entity] does its best to list all the properties associated with the entity object supplied.
 
+[`FindFaceImages`](FindFaceImages)
+
+FindFaceImages[image,scale] finds images in an image, scaling the returned image by scale (default 1). Larger values provide more context, smaller less.
+
 [`FindZeroCrossings`](FindZeroCrossings)
 
 FindZeroCrossings[list] returns pairs that indicate zero-crossing locations in list.
@@ -41,6 +45,10 @@ GAMutate[chromo] mutates a chromosome.
 [`GARepopulate`](GARepopulate)
 
 GARepopulate[pop,fitfunc] creates a new population using fitfunc.
+
+[`GetSymbolsDefinedInMX`](GetSymbolsDefinedInMX)
+
+GetSymbolsDefinedInMX[mxfile] returns a list of symbols defined in mxfile.
 
 [`ImageIdentifyFP`](ImageIdentifyFP)
 
@@ -62,6 +70,18 @@ ImportMP4Frames[file,start,dur] extracts frames from start of dur from MP4 file 
 
 ImportWebFrame[url] grabs a frame from the stream at url.
 
+[`LensDistortionCorrection`](LensDistortionCorrection)
+
+LensDistortionCorrection[image,{tx,ty},theta,{p1,p1},{k1,k2,k3...}] performs a lens distortion correction along with a generalized translation (t) and rotation (theta). p1 and p2 specify 1st order astygmatism and k1-6 the different orders of distortion beyond that. Note you only need to supply k's up to the desired order of correction.
+
+[`LensDistortPoint`](LensDistortPoint)
+
+LensDistortPoint[{x,y},{p1,p2},{k1,...}] projects point x,y using the distortion specified in the p and k vectors.
+
+[`NewKernelEvaluate`](NewKernelEvaluate)
+
+NewKernelEvaluate[expr] evaluates expr in a fresh, clean kernel and returns the result.
+
 [`PropertiesAvailability`](PropertiesAvailability)
 
 PropertiesAvailability[object] returns the {available, unavailable} properties for an object.
@@ -77,6 +97,10 @@ RectangleToDisk[rect] takes a rectangle and returns an equivalent disk.
 [`Spelunk`](Spelunk)
 
 Spelunk[symbol] will discover the definition of symbol. Underlined symbols in the output are clickable.
+
+[`UnitizedGaussianPDF`](UnitizedGaussianPDF)
+
+UnitizedGaussian[mu,sigma] gives a pure function of a PDF whose value at the mean = 1.0.
 
 [`UpdatePacletFile`](UpdatePacletFile)
 
